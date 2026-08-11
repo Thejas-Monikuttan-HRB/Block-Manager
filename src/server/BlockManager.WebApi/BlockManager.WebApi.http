@@ -1,0 +1,6 @@
+@BlockManager.WebApi_HostAddress = http://localhost:5023
+
+GET {{BlockManager.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

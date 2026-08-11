@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\BlockManager.Core",
+    "\\BlockManager.Core\\Domains",
+    "\\BlockManager.Core\\Enums"
+  ],
+  "SelectedNode": "\\BlockManager.Core\\Enums\\AppointmentStatus.cs",
+  "PreviewInSolutionExplorer": false
+}

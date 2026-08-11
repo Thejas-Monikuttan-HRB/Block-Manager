@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BlockManager.Application/BlockManager.Application.csproj" />
+  <Project Path="BlockManager.Core/BlockManager.Core.csproj" />
+  <Project Path="BlockManager.Infrastructure/BlockManager.Infrastructure.csproj" />
+  <Project Path="BlockManager.WebApi/BlockManager.WebApi.csproj" />
+</Solution>
