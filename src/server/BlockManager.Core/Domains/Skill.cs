@@ -10,6 +10,8 @@
 
         public ICollection<UserSkill> UserSkills { get; set; } = new List<UserSkill>();
 
-        public ICollection<Appointment> Appointments { get; set; } = new List<Appointment>();
+        public ICollection<MeetingType> MeetingTypes { get; set; }= new List<MeetingType>();
+
+        
     }
 }

@@ -1,5 +1,5 @@
 ﻿using BlockManager.Core.Domains;
-using BlockManager.Infrastructure.Data;
+
 using BlockManager.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;

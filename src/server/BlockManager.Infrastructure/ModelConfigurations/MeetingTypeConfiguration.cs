@@ -37,6 +37,11 @@ namespace BlockManager.Infrastructure.Persistence.Configurations
             // Prevent duplicates
             builder.HasIndex(mt => mt.Name)
                 .IsUnique();
+
+            builder.HasOne(mt => mt.Skill)
+                .WithMany(s => s.MeetingTypes)
+                .HasForeignKey(mt => mt.SkillId)
+                .OnDelete(DeleteBehavior.Restrict);
         }
     }
 }

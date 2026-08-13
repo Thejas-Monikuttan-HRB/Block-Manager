@@ -8,8 +8,6 @@ namespace BlockManager.Core.Domains
 
         public string UserId { get; set; } = string.Empty;
 
-        public long SkillId { get; set; }
-
         public long MeetingTypeId { get; set; }
 
         public string CustomerName { get; set; } = string.Empty;
@@ -39,8 +37,6 @@ namespace BlockManager.Core.Domains
         public DateTime? CompletedAt { get; set; }
 
         public User User { get; set; } = null!;
-
-        public Skill Skill { get; set; } = null!;
 
         public MeetingType MeetingType { get; set; } = null!;
     }

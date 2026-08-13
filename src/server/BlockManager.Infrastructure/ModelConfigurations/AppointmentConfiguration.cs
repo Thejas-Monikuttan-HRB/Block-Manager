@@ -17,7 +17,7 @@ namespace BlockManager.Infrastructure.Persistence.Configurations
             // Customer Details
             builder.Property(a => a.CustomerName)
                 .IsRequired()
-                .HasMaxLength(100);
+                .HasMaxLength(150);
 
             builder.Property(a => a.CustomerEmail)
                 .IsRequired()
@@ -70,17 +70,20 @@ namespace BlockManager.Infrastructure.Persistence.Configurations
                 .HasForeignKey(a => a.UserId)
                 .OnDelete(DeleteBehavior.Restrict);
 
-            // Appointment -> Skill (Many to One)
-            builder.HasOne(a => a.Skill)
-                .WithMany(s => s.Appointments)
-                .HasForeignKey(a => a.SkillId)
-                .OnDelete(DeleteBehavior.Restrict);
-
             // Appointment -> MeetingType (Many to One)
             builder.HasOne(a => a.MeetingType)
                 .WithMany(mt => mt.Appointments)
                 .HasForeignKey(a => a.MeetingTypeId)
                 .OnDelete(DeleteBehavior.Restrict);
+
+
+            builder.HasIndex(appointment => new
+            {
+                appointment.UserId,
+                appointment.AppointmentDate,
+                appointment.StartTime
+            }).IsUnique();
         }
+   
     }
 }
